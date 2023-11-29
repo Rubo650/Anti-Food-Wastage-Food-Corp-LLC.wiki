@@ -8,8 +8,14 @@ _In addition to our employee benefits, we also are extremely concerned with our 
 _With every new release of our product, we want to ensure that all customers are satisfied with the service that we can provide them. In order to uphold this standard, we are constantly bug-fixing and patching our systems, checking that all of our systems are running at maximum capacity, 100% of the time, without any hiccup, malfunction, or whatever else._
 
 4. ALWAYS HOLD YOURSELF ACCOUNTABLE.
-_Our systems will always be held to standard, 100% of the time, for all different systems and procedures, regardless of area. However, in the very unlikely case that we cannot uphold that standard, we as a company will always be ready to take accountability, and right what may have been wronged. Whether it'd be a software issue, logistics, legal, and etc. We will be sure to own up to  our mistakes._
+_Our systems will always be held to standard, 100% of the time, for all different systems and procedures, regardless of area. However, in the very unlikely case that we cannot uphold that standard, we as a company will always be ready to take accountability, and right what may have been wronged. Whether it'd be a software issue, logistics, legal, and etc. We will be sure to own up to our mistakes._
 
 Our trusted Board:
 
-_Gordon Ramsey:_ A very well decorated chef, restaurateur, TV show host, and writer makes a wonderful contribution to the AFWFC team. As a grandmaster of the culinary world with 17 Michelin stars under his belt, we can be safe to depend on him provide the data team with accurate expiration dates, as well as providing wonderful recipes, flavor data, and measurements. 
+_Gordon Ramsey:_ A very well decorated chef, restaurateur, TV show host, and writer makes a wonderful contribution to the AFWFC team. As a grandmaster of the culinary world with 17 Michelin stars under his belt, we can be safe to depend on him provide the data team with accurate expiration dates, as well as providing wonderful recipes, flavor data, and measurements. We can also count him to keep end users up to date on the latest culinary trends, information on restaurants, and to those running restaurants: advice on how to keep afloat and how to keep the customers wanting more.
+
+_Elon Musk:_ A billionaire entrepreneur and expert innovator, with multiple extremely successful startups such as: Tesla, SpaceX, and Boring Company. His ability to constantly innovate in the tech field and his huge financial backing, we can always make the promise that we will be able to bring new features to our systems by the days, and drive our corporation to its peak, 100% percent of the time.
+
+_Ellie Kriger:_ Host of the famous Food Network show "Healthy Appetite", as well as being a culinary nutritionist, and award winning cookbook author. Her insight into nutritious foods will help us provide our end users with the healthiest diets possible, and in addition to this, provide literal life saving dietary advice, for those that are in desperate need of it.
+
+_

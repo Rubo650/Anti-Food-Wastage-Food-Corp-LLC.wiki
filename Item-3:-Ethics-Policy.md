@@ -11,4 +11,5 @@ _With every new release of our product, we want to ensure that all customers are
 _Our systems will always be held to standard, 100% of the time, for all different systems and procedures, regardless of area. However, in the very unlikely case that we cannot uphold that standard, we as a company will always be ready to take accountability, and right what may have been wronged. Whether it'd be a software issue, logistics, legal, and etc. We will be sure to own up to  our mistakes._
 
 Our trusted Board:
+
 _Gordon Ramsey:_ A very well decorated chef, restaurateur, TV show host, and writer makes a wonderful contribution to the AFWFC team. As a grandmaster of the culinary world with 17 Michelin stars under his belt, we can be safe to depend on him provide the data team with accurate expiration dates, as well as providing wonderful recipes, flavor data, and measurements. 

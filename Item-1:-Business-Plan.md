@@ -28,6 +28,7 @@ _Food Saver(Hardware Installment and Software Application)_
 * Francis(Founder/CEO): Francis is also Software developer for the company, he also directs the meetings where changes or ideas are discussed. With a background in Computer Science, he is one of the lead developers of the application related to the hardware device being sold and is one of the 3 founders of the company. Francis grew up in Pangasinan Phillipines where he witnessed impoverished living conditions in the Manilla Slums and desired to change that. 
 ![Francis2](https://github.com/Rubo650/Anti-Food-Wastage-Food-Corp-LLC/assets/143466419/efa2c2f4-19be-41a8-9e98-f4fa42f4fbb7)
 * William(Founder/Project Manager): William is a Hardware Technology developer for the company, he ensures that the rest of the team in the company are finishing tasks and relays to them what decisions or projects that we decide to undertake. With a background in Computer Engineering, he is one of the lead developers of the device and one of the 3 founders of the company. William grew up in San Francisco California and came across many homeless individuals in the main city, he wished to help make their situation better and start tech companies that will help the world.
+<img width="284" alt="Screen Shot 2023-11-28 at 5 50 14 PM" src="https://github.com/Rubo650/Anti-Food-Wastage-Food-Corp-LLC/assets/143466419/e01a0009-2601-48aa-9fb5-26a67b442aa2">
 
 
 **Strategy(OKRs)**

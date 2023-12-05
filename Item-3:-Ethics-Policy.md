@@ -16,6 +16,6 @@ _Gordon Ramsey:_ A very well decorated chef, restaurateur, TV show host, and wri
 
 _Elon Musk:_ A billionaire entrepreneur and expert innovator, with multiple extremely successful startups such as: Tesla, SpaceX, and Boring Company. His ability to constantly innovate in the tech field and his huge financial backing, we can always make the promise that we will be able to bring new features to our systems by the days, and drive our corporation to its peak, 100% percent of the time.
 
-_Ellie Kriger:_ Host of the famous Food Network show "Healthy Appetite", as well as being a culinary nutritionist, and award winning cookbook author. Her insight into nutritious foods will help us provide our end users with the healthiest diets possible, and in addition to this, provide literal life saving dietary advice, for those that are in desperate need of it.
+_Ellie Krieger:_ Host of the famous Food Network show "Healthy Appetite", as well as being a culinary nutritionist, and award winning cookbook author. Her insight into nutritious foods will help us provide our end users with the healthiest diets possible, and in addition to this, provide literal life saving dietary advice, for those that are in desperate need of it.
 
 _
